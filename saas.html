@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SaaSify - Modern SaaS Platform</title>
+<style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ff6a00, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav a {
+    margin-left: 25px;
+    font-weight: 500;
+    color: #333;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff6a00;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 120px 20px;
+    overflow: hidden;
+    color: #fff;
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    z-index: 2;
+    position: relative;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    z-index: 2;
+    position: relative;
+}
+
+.hero button {
+    padding: 15px 50px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    background: #ff6a00;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 2;
+    position: relative;
+}
+
+.hero button:hover {
+    background: #ff8c42;
+}
+
+/* Animated shapes */
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.6;
+    animation: float 10s infinite ease-in-out alternate;
+}
+
+.shape1 { width: 200px; height: 200px; background: #ffd700; top: -50px; left: -50px; animation-delay: 0s;}
+.shape2 { width: 300px; height: 300px; background: #ff6a00; bottom: -100px; right: -100px; animation-delay: 2s;}
+.shape3 { width: 150px; height: 150px; background: #ff8c42; top: 50%; left: -75px; animation-delay: 4s;}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg);}
+    50% { transform: translateY(-30px) rotate(45deg);}
+    100% { transform: translateY(0px) rotate(0deg);}
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 100px 20px;
+    background: #fff;
+}
+
+.feature-card {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    width: 280px;
+    margin: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.feature-card p {
+    font-size: 16px;
+}
+
+/* Icons */
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Pricing */
+.pricing {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+
+.pricing h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+.pricing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 250px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    color: #333;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+}
+
+.pricing-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #ff6a00;
+}
+
+.pricing-card p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.pricing-card span {
+    font-size: 32px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.pricing-card button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    background: #ff6a00;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pricing-card button:hover {
+    background: #ff8c42;
+}
+
+/* Footer */
+footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #333;
+    color: #fff;
+}
+
+footer a {
+    margin: 0 10px;
+    color: #ffd700;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .features, .pricing-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <h1>SaaSify</h1>
+    <nav>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+
+    <h2>Revolutionize Your Workflow</h2>
+    <p>Powerful SaaS tools to streamline your business operations and boost productivity with modern analytics.</p>
+    <button>Get Started</button>
+</section>
+
+<!-- Features Section -->
+<section class="features" id="features">
+    <div class="feature-card">
+        <div class="icon">📊</div>
+        <h3>Analytics</h3>
+        <p>Track your business growth and performance with real-time analytics.</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">🤝</div>
+        <h3>Collaboration</h3>
+        <p>Seamlessly work with your team anywhere in the world.</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">⚡</div>
+        <h3>Automation</h3>
+        <p>Automate repetitive tasks and focus on what matters most.</p>
+    </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="pricing" id="pricing">
+    <h2>Pricing Plans</h2>
+    <div class="pricing-cards">
+        <div class="pricing-card">
+            <h3>Basic</h3>
+            <span>$19/mo</span>
+            <p>For small teams just getting started.</p>
+            <button>Choose Plan</button>
+        </div>
+        <div class="pricing-card">
+            <h3>Pro</h3>
+            <span>$49/mo</span>
+            <p>For growing businesses that need more features.</p>
+            <button>Choose Plan</button>
+        </div>
+        <div class="pricing-card">
+            <h3>Enterprise</h3>
+            <span>$99/mo</span>
+            <p>For large organizations with advanced needs.</p>
+            <button>Choose Plan</button>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+    <p>Connect with us:</p>
+    <a href="#">GitHub</a> |
+    <a href="#">LinkedIn</a> |
+    <a href="mailto:contact@saasify.com">Email</a> |
+    <span>📞 +91 7010683093</span>
+    <p>&copy; 2025 SaaSify. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
